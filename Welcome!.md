@@ -6,7 +6,7 @@ For the installation just look in the readme, it's all explained! You don't even
 The project is completely open source, so I don't care if you use moisty for your own server without paying, I just don't want anyone hosting my bot and selling it. I mean I did put a lot of work in this project, and I will keep working on it, so this little 1$ is pretty much just for my morning coffee, I hope you understand!
 
 #### Documentation
-See the documentation here!
+See the documentation [here](https://github.com/MathieuAuclair/MoistyTheBot/wiki/Documentation)!
 
 #### Contributor
 If you want to contribute to this project, just make a pull request for a feature, and make sure that you request pass all the test in the "test" folder. Then I'll think about adding you to the project and split the profit with you if you contribute enough!
