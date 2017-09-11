@@ -9,6 +9,10 @@
 * formatSqlString(string<string>)
 > set string to avoid SQL request error
 #### pool (sqlPool.js)
+
+***
+
+
 ###### function
 * getPool()
 > return a pool connection to database and create a connection to database if connection doesn't exist.
